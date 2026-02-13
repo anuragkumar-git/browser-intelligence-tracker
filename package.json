@@ -1,0 +1,13 @@
+{
+  "name": "browser-intelligence-tracker",
+  "version": "1.0.0",
+  "description": "A Chromium-based browser extension that tracks user browsing activity and provides productivity analytics.",
+  "main": "index.js",
+  "scripts": {
+   
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
